@@ -1,0 +1,96 @@
+**English** | [简体中文](README_ZH.md)
+
+# FormCraft Kit for Flutter
+
+**A multi-step form engine that keeps its promises: async validation that does not race, drafts that survive a restart, and a review screen buyers expect.**
+
+<p align="center">
+  <img src="showcase/screens-overview.png" alt="Nine screens: draft resume, a filled step, validation errors, an async check, dark mode, preferences, review light and dark, and a 320 dp phone" width="880">
+</p>
+
+This repository is the public showcase. The source code is a commercial package, sold on
+[Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit) and
+[Codester](https://www.codester.com/StephenColor). No `.dart` files live here.
+
+---
+
+## The three bugs this kit designs out
+
+Multi-step forms are a solved problem right up until they are in front of a user.
+
+**1. Validation that lies.** A step passes because every field was valid 800 ms ago. The
+email check is still in flight when the user taps Continue, so the form advances with a
+server-side rejection already on its way. FormCraft awaits the check for the value that is
+on screen, and throws away an answer that arrives after the user typed again.
+
+**2. Drafts that drift.** Someone closes the app at step 3. You ship an update that renames
+a field. Their draft now maps to a form that no longer exists — or, worse, maps correctly and
+silently drops half of it. FormCraft drafts carry an explicit `schemaVersion` and a safe
+restore path; a draft from another version is ignored, not half-applied.
+
+**3. A review screen nobody built.** Users cannot check what they typed, so support gets
+"I entered the wrong postcode" emails. `FormCraftSummary` is generated from the same specs
+the wizard renders, so it cannot drift from the form.
+
+<p align="center">
+  <img src="showcase/screen-3-step-errors.png" width="270" alt="Validation errors with the per-step banner">
+  <img src="showcase/screen-4-checking.png" width="270" alt="An async service-area check in flight">
+  <img src="showcase/screen-7-review.png" width="270" alt="The generated review screen">
+</p>
+
+## What is inside
+
+- **Declarative schema.** `StepSpec` and `FormFieldSpec`: ten field kinds (text, multiline,
+  email, phone, number, single choice, multi choice, toggle, date, consent), conditional
+  fields with `visibleWhen`, custom rules and custom review formatting.
+- **A controller, not a framework.** `FormCraftController` is a `ChangeNotifier`: navigation,
+  per-step and full validation, sync and debounced async rules, an error map, single-flight
+  submit, draft autosave and restore. No state management package.
+- **A wizard widget.** `FormCraftWizard` renders the progress header, the per-step ticks,
+  the "n fields need attention" banner, the fields and the footer. It is a `Scaffold` with no
+  `Navigator` dependency, so it works under `Navigator`, `go_router` or a custom shell.
+- **Drafts and resume.** Autosave with a debounce, JSON draft with a schema version,
+  a `FormCraftStore` interface you implement against `shared_preferences` or a file, and
+  `FormCraftResumeCard` ("Saved 4 minutes ago · step 2 of 4").
+- **A demo app.** *Harbor*: a four-step rental application with a simulated service-area
+  postcode check, draft resume, review and a success reference.
+
+<table>
+  <tr>
+    <td><img src="showcase/screen-1-home-resume.png" width="220" alt="Home with a stored draft"></td>
+    <td><img src="showcase/screen-5-household-dark.png" width="220" alt="Dark mode choice cards"></td>
+    <td><img src="showcase/screen-6-preferences.png" width="220" alt="Multi-choice chips"></td>
+    <td><img src="showcase/screen-9-narrow-320.png" width="220" alt="320 dp at large text"></td>
+  </tr>
+</table>
+
+## Quality
+
+| | |
+| --- | --- |
+| Dependencies | Flutter SDK only — zero third-party pub packages |
+| Analysis | `flutter analyze` — no issues |
+| Tests | **282**, all passing |
+| Layout | 320 dp, 2.0× and 3.0× text scale, RTL, keyboard insets |
+| Themes | Light and dark, status-bar styling for both, 48 dp targets |
+| Platforms | iOS, Android, web, macOS, Windows, Linux |
+
+The test suite covers the controller (navigation, blocking, single-flight submit, reset),
+every validator, draft JSON round-trips and corrupt input, debounce timing, late async
+answers, the widget tree at 320 dp with 2.0×/3.0× text in light, dark and RTL, and a full
+demo run from the home screen to a stored draft. The delivered ZIP is re-tested from a
+clean directory.
+
+## Get it
+
+- **Gumroad** — [FormCraft Kit for Flutter, $2.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit)
+- **Codester** — [StephenColor's items](https://www.codester.com/StephenColor)
+- **Licence** — commercial: unlimited apps, modify, ship closed source; no reselling the source.
+
+<p align="center">
+  <img src="showcase/cover-1280x720.png" alt="FormCraft Kit for Flutter" width="880">
+</p>
+
+---
+
+Flutter and Dart are trademarks of Google LLC. This kit is not affiliated with Google.
