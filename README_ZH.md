@@ -10,7 +10,7 @@
 
 本仓库是公开展示页。源码是商业套件，在
 [Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit) 与
-[Codester](https://www.codester.com/StephenColor) 出售。这里没有任何 `.dart` 文件。
+[Codester](https://www.codester.com/items/78028/formcraft-kit-flutter-multi-step-form-engine) 出售。这里没有任何 `.dart` 文件。
 
 ---
 
@@ -73,7 +73,7 @@ FormCraft 会等待屏幕上这个值对应的检查结果，并把用户重新�
 ## 购买
 
 - **Gumroad** —— [FormCraft Kit for Flutter，$2.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit)
-- **Codester** —— [StephenColor 的作品](https://www.codester.com/StephenColor)
+- **Codester** —— [FormCraft Kit - Flutter Multi-Step Form Engine](https://www.codester.com/items/78028/formcraft-kit-flutter-multi-step-form-engine)：Regular 或 Extended 授权
 - **授权** —— 商业授权：无限应用、可修改、可闭源发布；不得转售源码。
 
 <p align="center">

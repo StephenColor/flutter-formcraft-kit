@@ -4,7 +4,7 @@ Copyright © 2026 StephenColor. All rights reserved.
 
 <!-- purchase:start -->
 Purchased from: https://stephencolor.gumroad.com/l/flutter-formcraft-kit
-or https://www.codester.com/StephenColor
+or https://www.codester.com/items/78028/formcraft-kit-flutter-multi-step-form-engine
 <!-- purchase:end -->
 
 This licence is granted to the person or company that bought the kit (the
