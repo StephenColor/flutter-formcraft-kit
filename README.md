@@ -2,6 +2,10 @@
 
 # FormCraft Kit for Flutter
 
+> ### 🎮 [Try the interactive live demo →](https://stephencolor.github.io/flutter-ai-starter-kit/)
+>
+> A clickable HTML demo of the kits in this series — streamed markdown chat, a full voice turn and a kanban board — and all ten kits in one place. No install, no signup.
+
 **A multi-step form engine that keeps its promises: async validation that does not race, drafts that survive a restart, and a review screen buyers expect.**
 
 <p align="center">

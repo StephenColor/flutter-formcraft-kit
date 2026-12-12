@@ -1,5 +1,9 @@
 # FormCraft Kit for Flutter
 
+> ### 🎮 [在线交互试玩 →](https://stephencolor.github.io/flutter-ai-starter-kit/)
+>
+> 这一系列套件的可点击 HTML 演示：流式 Markdown 对话、一次完整语音回合、一块看板，十款套件一页看完。不用安装、不用注册。
+
 [English](README.md) | **简体中文**
 
 **一个真正靠得住的多步表单引擎：异步校验不会抢跑，草稿能跨重启恢复，审核页开箱即用。**
