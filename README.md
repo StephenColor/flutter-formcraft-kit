@@ -13,7 +13,7 @@
 </p>
 
 This repository is the public showcase. The source code is a commercial package, sold on
-[Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit) and
+[Gumroad — $1.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit) and
 [Codester](https://www.codester.com/items/78028/formcraft-kit-flutter-multi-step-form-engine).
 No `.dart` files live here.
 
@@ -88,7 +88,7 @@ clean directory.
 
 ## Get it
 
-- **Gumroad** — [FormCraft Kit for Flutter, $2.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit)
+- **Gumroad** — [FormCraft Kit for Flutter, $1.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit)
 - **Codester** — [FormCraft Kit - Flutter Multi-Step Form Engine](https://www.codester.com/items/78028/formcraft-kit-flutter-multi-step-form-engine) — Regular or Extended licence
 - **Licence** — commercial: unlimited apps, modify, ship closed source; no reselling the source.
 
@@ -105,7 +105,7 @@ Flutter and Dart are trademarks of Google LLC. This kit is not affiliated with G
 ## The Flutter Production Suite
 
 Ten zero-dependency Flutter kits, 1,676 tests between them. This one is part of the series — the
-[10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $29.00 bought one at a time.
+[10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $19.00 bought one at a time.
 
 <p align="center">
   <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">

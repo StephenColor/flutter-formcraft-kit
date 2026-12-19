@@ -13,7 +13,7 @@
 </p>
 
 本仓库是公开展示页。源码是商业套件，在
-[Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit) 与
+[Gumroad — $1.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit) 与
 [Codester](https://www.codester.com/items/78028/formcraft-kit-flutter-multi-step-form-engine) 出售。这里没有任何 `.dart` 文件。
 
 ---
@@ -76,7 +76,7 @@ FormCraft 会等待屏幕上这个值对应的检查结果，并把用户重新�
 
 ## 购买
 
-- **Gumroad** —— [FormCraft Kit for Flutter，$2.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit)
+- **Gumroad** —— [FormCraft Kit for Flutter，$1.90](https://stephencolor.gumroad.com/l/flutter-formcraft-kit)
 - **Codester** —— [FormCraft Kit - Flutter Multi-Step Form Engine](https://www.codester.com/items/78028/formcraft-kit-flutter-multi-step-form-engine)：Regular 或 Extended 授权
 - **授权** —— 商业授权：无限应用、可修改、可闭源发布；不得转售源码。
 
@@ -92,7 +92,7 @@ Flutter 与 Dart 是 Google LLC 的商标。本套件与 Google 无关联。
 
 ## Flutter Production Suite 全家桶
 
-十款零依赖 Flutter 套件，合计 1,676 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $29.00。
+十款零依赖 Flutter 套件，合计 1,676 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
 
 <p align="center">
   <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">
