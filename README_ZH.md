@@ -65,7 +65,7 @@ FormCraft 会等待屏幕上这个值对应的检查结果，并把用户重新�
 | --- | --- |
 | 依赖 | 仅 Flutter SDK —— 零第三方 pub 包 |
 | 静态检查 | `flutter analyze` —— 无问题 |
-| 测试 | **282** 项，全部通过 |
+| 测试 | **293** 项，全部通过 |
 | 布局 | 320dp、2.0× 与 3.0× 字号、RTL、键盘弹出 |
 | 主题 | 浅色与深色、两种明暗的状态栏样式、48dp 触控目标 |
 | 平台 | iOS、Android、Web、macOS、Windows、Linux |
@@ -92,7 +92,7 @@ Flutter 与 Dart 是 Google LLC 的商标。本套件与 Google 无关联。
 
 ## Flutter Production Suite 全家桶
 
-十款零依赖 Flutter 套件，合计 1,677 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
+十款零依赖 Flutter 套件，合计 1,699 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
 
 <p align="center">
   <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">

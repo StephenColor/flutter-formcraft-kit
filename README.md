@@ -75,7 +75,7 @@ the wizard renders, so it cannot drift from the form.
 | --- | --- |
 | Dependencies | Flutter SDK only — zero third-party pub packages |
 | Analysis | `flutter analyze` — no issues |
-| Tests | **282**, all passing |
+| Tests | **293**, all passing |
 | Layout | 320 dp, 2.0× and 3.0× text scale, RTL, keyboard insets |
 | Themes | Light and dark, status-bar styling for both, 48 dp targets |
 | Platforms | iOS, Android, web, macOS, Windows, Linux |
@@ -104,7 +104,7 @@ Flutter and Dart are trademarks of Google LLC. This kit is not affiliated with G
 
 ## The Flutter Production Suite
 
-Ten zero-dependency Flutter kits, 1,677 tests between them. This one is part of the series — the
+Ten zero-dependency Flutter kits, 1,699 tests between them. This one is part of the series — the
 [10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $19.00 bought one at a time.
 
 <p align="center">

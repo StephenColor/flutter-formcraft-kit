@@ -38,8 +38,7 @@ This licence is granted to the person or company that bought the kit (the
 - Applications you build may be sold without any further payment to the author.
 - The kit is provided "as is", without warranty of any kind. The author is not
   liable for any claim, damage or loss arising from its use. You are responsible
-  for your own store compliance, privacy declarations, permission purpose
-  strings, refunds and taxes.
+  for your own store compliance, privacy declarations, refunds and taxes.
 - The kit validates and stores what you tell it to; what you collect from users,
   how long you keep a draft, and what your privacy policy must declare remain
   your responsibility.
